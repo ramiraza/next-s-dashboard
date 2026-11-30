@@ -1,7 +1,4 @@
+
 export default function Invoices() {
-  return (
-    <div>
-      <p>Invoices Page</p>
-    </div>
-  )
+  return <p>Invoices Page</p>
 }
